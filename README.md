@@ -22,10 +22,6 @@ Bachelor's thesis — four integrators (Euler, Leapfrog, RK4, Yoshida) compared 
 2D simulation and streamplot visualisation of electric fields for dipole and multi-charge configurations.
 `Python` `NumPy` `Matplotlib`
 
-**Movie Box Office Revenue Prediction**
-Regression pipeline on 63k+ movie records; Random Forest, R² = 0.81.
-`Python` `Pandas` `scikit-learn`
-
 **Planora — Full-Stack Task Management**
 Kanban-style project management tool, team of 4.
 `Django` `React` `TypeScript` `PostgreSQL` `Docker`
